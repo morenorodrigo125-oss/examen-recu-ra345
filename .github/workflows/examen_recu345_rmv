@@ -1,3 +1,8 @@
+Ese código ya tiene una pinta excelente y la indentación es perfecta. Está limpio, organizado y usa las versiones más recientes de las acciones.
+
+Aquí tienes la versión final "pulida" (asegurándome de que no haya caracteres invisibles extraños que a veces se cuelan al copiar y pegar) y un par de observaciones para que tu despliegue sea un éxito:
+
+YAML
 name: CI/CD Pipeline
 
 on:
@@ -22,7 +27,7 @@ jobs:
         with:
           java-version: '23'
           distribution: 'temurin'
-          cache: 'maven' # Recomendado para acelerar builds futuros
+          cache: 'maven'
 
       - name: Build con Maven
         run: mvn clean package -DskipTests=false
